@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <script defer src="JS/script.js"></script>
+</head>
+<body>
+
+  <!-- Tela de início -->
+  <div id="start-screen">
+      <h1>press!</h1>
+      <div class="cloud cloud1"></div>
+      <div class="cloud cloud2"></div>
+  </div>
+
+  <!-- Vídeo de fundo -->
+  <video autoplay muted loop playsinline id="bg-video">
+      <source src="VIDEO/fundo.mp4" type="video/mp4">
+      Seu navegador não suporta vídeo HTML5.
+  </video>
+
+  <audio id="bg-audio" loop>
+      <source src="AUDIO/music.mp3" type="audio/mpeg">
+      Seu navegador não suporta áudio HTML5.
+  </audio>
+
+  <!-- Overlay opcional -->
+  <div class="overlay"></div>
+
+  <!-- Container do perfil -->
+  <div class="container">
+      <div class="profile-box">
+          <img src="IMG/lillpeep.webp" alt="Foto de Perfil" class="avatar">
+          <h2 class="nome">romank1ng</h2>
+          <p class="descricao">better than yesterday.</p>
+
+          <div class="tags">
+              <span class="tag">🕹️ Gamer</span>
+          </div>
+
+          <div class="links">
+              <a href="#"><img src="https://img.icons8.com/fluency/48/instagram-new.png" alt="Instagram"></a>
+              <a href="#"><img src="https://img.icons8.com/fluency/48/tiktok.png" alt="TikTok"></a>
+              <a href="#"><img src="https://img.icons8.com/fluency/48/discord.png" alt="Discord"></a>
+          </div>
+
+          <div class="volume-control neon">
+              <label for="volume">🔊</label>
+              <input type="range" id="volume" min="0" max="1" step="0.01" value="0.5">
+          </div>
+      </div>
+  </div>
+
+</body>
+</html>
